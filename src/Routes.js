@@ -2,7 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import { SignInPage, PrivateRoute } from './auth/index.js';
 import { NavBar } from './navigation/index.js';
-import { BrowsePhotosPage, UploadPhotoPage } from './photos/index.js';
+import { BrowsePhotosPage, UploadPhotoPage, PhotoDetailPage } from './photos/index.js';
 
 const routes = [{
     path:  '/sign-in',
@@ -20,6 +20,12 @@ const routes = [{
     exact: true,
     private: true
 },
+{
+    path:'/photos/:id',
+    Component: PhotoDetailPage,
+    exact: true,
+    private: true
+}
 ];
 
 export const RouteMap = ({user, isLoading}) => (

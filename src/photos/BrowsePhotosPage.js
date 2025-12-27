@@ -13,7 +13,7 @@ export const BrowsePhotosPage = () => {
         data: sharedPhotos,
     } = useProtectedResource('/shared-photos', []);
     const isLoading = isLoadingMyPhotos || isLoadingSharedPhotos;
-    console.log(myPhotos, sharedPhotos);
+   
     return(
             <>
                 <h1>Browse Away</h1>
